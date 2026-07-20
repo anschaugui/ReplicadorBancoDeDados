@@ -117,5 +117,4 @@ public class DirecaoDAO {
         tb.setHabilitado(rs.getBoolean("HABILITADO"));
         return tb;
     }
-
 }
